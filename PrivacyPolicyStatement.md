@@ -1,29 +1,66 @@
+This privacy policy applies to the Screen hipsters:wallpaper HD app (hereby referred to as "Application") for mobile devices that was created by tarda msa (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
 
-This app respects and protects the privacy of all users who use the service. In order to provide you with more accurate and personalized services, this app will use and disclose your personal information in accordance with this Privacy Policy. However, this application will treat this information with a high degree of diligence and prudence. Except as otherwise provided in this Privacy Policy, this application will not disclose or provide this information to third parties without your prior permission. This app will update this privacy policy from time to time. By agreeing to this Application Services Use Agreement, you are deemed to have agreed to the entire content of this Privacy Policy. This Privacy Policy is an integral part of this Application Service Agreement.
-1. Scope of application
-b) the information on your browser and computer that is automatically received and recorded by the application when you use the application web service or access the web page of the application, including but not limited to your IP address, browser type, use Data such as language, date and time of access, hardware and software feature information, and web page records you need;
-c) User personal data obtained by the application from a business partner through legal means.
-You understand and agree that the following information does not apply to this Privacy Policy:
-a) Keyword information that you enter when using the search service provided by this app;
-b) Information about the information you have collected in this application, including but not limited to participation activities, transaction information and evaluation details;
-c) Violation of the law or violation of this application and the actions that this application has taken against you.
-2. Information use
-a) This application does not provide, sell, rent, share or trade your personal information to any unrelated third party, unless you have obtained your permission in advance, or the third party and this application (including the affiliates of this application) are either individually or jointly You provide the service, and after the service is over, it will be blocked from accessing all of this material that it has previously been able to access.
+Information Collection and Use
+The Application collects information when you download and use it. This information may include information such as
+Your device's Internet Protocol address (e.g. IP address)
+The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
+The operating system you use on your mobile device
 
-b) This application also does not allow any third party to collect, edit, sell or distribute your personal information by any means. Any user of this application platform who engages in the above activities, once found, the application has the right to immediately terminate the service agreement with the user.
-c) For the purpose of serving the User, the App may use the information you use to provide you with information of interest to you, including but not limited to, to send you product and service information, or to share information with the App Partner so that they may You send information about its products and services (the latter requires your prior consent).
-3. Information disclosure
-In the following circumstances, this application will disclose your personal information in whole or in part according to your personal wishes or the law:
-a) disclose to third parties with your prior consent;
-b) in order to provide the products and services you request, you must share your personal information with third parties;
-c) disclosure to third parties or administrative or judicial authorities in accordance with the relevant provisions of the law, or at the request of the administrative or judicial authorities;
-d) If you have violated relevant Chinese laws, regulations or this application service agreement or related rules, you need to disclose it to third parties;
-e) If you are a qualified IP Complainant and have filed a complaint, it should be disclosed to the Respondent at the request of the Complainant so that both parties can handle possible rights disputes;
-f) In a transaction created on this application platform, if any party to the transaction performs or partially fulfills the transaction obligation and makes a request for information disclosure, the application has the right to decide to provide the user with the necessary information such as the contact information of the counterparty of the transaction. To facilitate the completion of the transaction or the resolution of the dispute.
-g) Other disclosures that this application considers appropriate in accordance with laws, regulations or website policies.
-4. Information storage and exchange
-The information and materials collected by you in this application will be stored on the application and/or the servers of its affiliates, which may be sent to your country, region or the location where the application collects information and materials. It is accessed, stored and displayed outside the country.
-5. Information security
-a) This application account has security protection function. Please keep your username and password information safe. This application will ensure that your information is not lost, not abused or altered by security measures such as encrypting user passwords. Despite the aforementioned security measures, please also note that there are no “perfect security measures” on the information network.
-b) When using this application web service for online transactions, you will inevitably have to deal with the counterparty or potential transaction pair
-The party discloses its personal information, such as contact information or postal address. Please protect your personal information and provide it to others only when necessary. If you find that your personal information is leaked, especially if the application username and password are leaked, please contact the application customer service immediately so that the application can take corresponding measures.
+
+The Application does not gather precise information about the location of your mobile device.
+
+For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+
+Third Party Access
+Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+
+Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+
+[Google Play Services](https://www.google.com/policies/privacy/)
+
+[Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+
+[Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+
+[Facebook](https://www.facebook.com/about/privacy/update/printable)
+
+[Unity](https://unity3d.com/legal/privacy-policy)
+
+[AppLovin](https://www.applovin.com/privacy/)
+
+[Vungle](https://vungle.com/privacy/)
+
+[Adjust](https://www.adjust.com/terms/privacy-policy)
+
+
+The Service Provider may disclose User Provided and Automatically Collected Information:
+as required by law, such as to comply with a subpoena, or similar legal process;
+when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
+with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+
+
+Opt-Out Rights
+You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+
+Data Retention Policy
+The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at [msaadiradoine58@gmail.com](mailto:msaadiradoine58@gmail.com) and they will respond in a reasonable time.
+
+Children
+The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+
+The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider ([msaadiradoine58@gmail.com](mailto:msaadiradoine58@gmail.com)) so that they will be able to take the necessary actions.
+
+
+Security
+The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+
+Changes
+This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+
+This privacy policy is effective as of 2024-07-19
+
+Your Consent
+By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+
+Contact Us
+If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at [msaadiradoine58@gmail.com](mailto:msaadiradoine58@gmail.com).
